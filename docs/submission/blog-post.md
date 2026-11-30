@@ -1,6 +1,6 @@
 # I built a time machine for a diamond factory, spec-first with Kiro
 
-*Kiroween 2026, Frankenstein category. [Live demo](https://3-106-245-39.sslip.io) ·
+*Kiroween 2026, Frankenstein category. [Live demo](https://realitycheck.duckdns.org) ·
 [3-minute video](https://youtu.be/Rw4WrUri5G0) · [Code](https://github.com/DRishu070501/RealityCheck)*
 
 In a diamond factory, a rough packet takes about **seventeen days** to reach dispatch. The people who work on
@@ -131,7 +131,7 @@ which flattered the result. We fixed the comparison window and published the les
 engine is deterministic") become context for every task. That's what turned "AI on top of a simulation" into
 something I can trust.
 
-Try it at **https://3-106-245-39.sslip.io**, and the code, including the whole `.kiro` directory, is at
+Try it at **https://realitycheck.duckdns.org**, and the code, including the whole `.kiro` directory, is at
 **https://github.com/DRishu070501/RealityCheck**.
 
 *#Kiro #Kiroween #KiroweenHackathon26*

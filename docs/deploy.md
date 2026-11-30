@@ -48,7 +48,8 @@ The live demonstration runs on an AWS free-plan account: a **t4g.small** (ARM, 2
 and a 20 GB gp3 disk. A free-plan account comes with $100 of credit for six months and is never charged; it is
 locked to the region chosen at sign-up. The security group allows SSH from one address, and HTTP and HTTPS from
 anywhere. The server got 2 GB of swap as headroom (`fallocate`, `mkswap`, `swapon`, a line in `/etc/fstab`) and
-Docker from get.docker.com; `ship.sh` did the rest. The site name is the server's IP on sslip.io.
+Docker from get.docker.com; `ship.sh` did the rest. The site name is `realitycheck.duckdns.org`, a free DuckDNS subdomain
+pointed at the server's IP.
 
 All 80 browser tests passed against the public address. With the stack running, the server had about 800 MB of
 memory available.

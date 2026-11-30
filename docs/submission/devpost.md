@@ -6,7 +6,7 @@ Paste each section into the matching Devpost field.
 - **Tagline (one line):** A time machine for the factory floor: stop at any recorded moment, change one
   decision, and watch the other future play out beside the one that happened.
 - **Category:** Frankenstein
-- **Links:** public app https://3-106-245-39.sslip.io, video https://youtu.be/Rw4WrUri5G0, repository https://github.com/DRishu070501/RealityCheck
+- **Links:** public app https://realitycheck.duckdns.org, video https://youtu.be/Rw4WrUri5G0, repository https://github.com/DRishu070501/RealityCheck
 - **Blog Prize post:** https://dev.to/drishu070501/i-built-a-time-machine-for-a-diamond-factory-spec-first-with-kiro-1ao9
 - **Video note (optional, for transparency):** The narration is an AI-generated voice (ElevenLabs).
 - **Screenshots:** `docs/screenshots/01-overview.png` to `09-halloween-ghost-futures.png`, then `10-import-data.png`, in order.
@@ -109,7 +109,7 @@ changed the engine. The spec stayed the source of truth even when the data prove
   doesn't support a cause.
 - A real factory backtest, run privately and published as rounded errors: within about a fifth on packets
   finished over a week, and wrong in ways we document.
-- 345 unit, 120 integration, 251 frontend and 80 browser tests, including accessibility checks in both
+- 345 unit, 125 integration, 264 frontend and 80 browser tests, including accessibility checks in both
   themes. All 80 browser tests also pass against the live public site. A fresh clone starts with one command.
 
 ## What we learned
