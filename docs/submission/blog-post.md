@@ -1,6 +1,6 @@
 # I built a time machine for a diamond factory, spec-first with Kiro
 
-*Kiroween 2026, Frankenstein category. [Live demo](https://realitycheck.duckdns.org) ·
+*I wrote this post as part of the Kiroween 2026 hackathon (Frankenstein category). [Live demo](https://realitycheck.duckdns.org) ·
 [3-minute video](https://youtu.be/Rw4WrUri5G0) · [Code](https://github.com/DRishu070501/RealityCheck)*
 
 In a diamond factory, a rough packet takes about **seventeen days** to reach dispatch. The people who work on
